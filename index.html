@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hydro Wave download</title>
+<meta name="claude:search" content="Download page for the Hydro Wave hoverboard ocean game test build. Big download buttons for the Steam Deck and Windows packages, the board lineup with each board's strengths, and step-by-step Steam Deck install commands with copy buttons. Looks like a game store landing page over a glowing ocean wave at sunset.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eaf6fb,#041428);--band:light-dark(#ffffff,#0a2140);--ink:light-dark(#071a30,#eaf7ff);--soft:light-dark(#3d5670,#a9c4dc);--sea:#14d9c4;--sun:#ff8a3d;--line:light-dark(#cfe3ee,#173b63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Exo 2",Inter,sans-serif;font-style:italic;font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{position:relative;min-height:min(92vh,760px);display:grid;align-items:end;color:#fff;background:#041428 url(img/hero.jpg) center/cover no-repeat}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,20,40,.15) 0%,rgba(4,20,40,.25) 45%,rgba(4,20,40,.92) 100%)}
+.hero{position:relative;z-index:1;padding:48px 20px 44px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end;max-width:1240px;margin:0 auto;width:100%}
+.logo{width:min(520px,90%);display:block;filter:drop-shadow(0 6px 24px rgba(0,0,0,.45))}
+.story{font-size:19px;max-width:34em;margin:14px 0 0;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.get{background:rgba(4,20,40,.78);backdrop-filter:blur(6px);border:1px solid rgba(20,217,196,.35);border-radius:18px;padding:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;border-radius:14px;background:var(--sun);color:#1a0b00;font:800 italic 22px "Exo 2",Inter,sans-serif;text-decoration:none;box-shadow:0 8px 28px rgba(255,138,61,.45)}
+.btn:hover,.btn:focus-visible{background:#ffa463;outline:3px solid #fff;outline-offset:2px}
+.btn svg{width:26px;height:26px}
+.alt{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:15px}
+.alt a{color:var(--sea);font-weight:600}
+.note{font-size:14px;color:#c9dcec;margin:12px 0 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#041428;background:var(--sea);border-radius:99px;padding:3px 10px;margin-bottom:10px}
+section{padding:64px 0}
+.band{background:var(--band)}
+.lede{color:var(--soft);max-width:44em;margin:0 0 28px}
+.boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.board{background:#0d2238;color:#eaf7ff;border-radius:16px;padding:14px 14px 16px;border-top:4px solid var(--c)}
+.board img{width:100%;aspect-ratio:2/1;object-fit:contain;display:block}
+.board b{display:block;font:800 italic 21px "Exo 2",Inter,sans-serif;color:var(--c);margin-top:6px}
+.board span{display:block;font-size:14px;color:#b9d0e4}
+.board em{font-style:normal;font-size:12px;font-weight:700;color:#041428;background:#ffd36b;border-radius:99px;padding:2px 8px;display:inline-block;margin-top:8px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:start}
+.cover{width:100%;border-radius:18px;display:block;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 62px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--sea);color:#041428;font:800 italic 18px/32px "Exo 2",Inter,sans-serif;text-align:center}
+ol.steps b{display:block;font-size:17px}
+.cmd{display:flex;gap:8px;margin-top:10px;align-items:stretch}
+.cmd code{flex:1;background:#041428;color:#c8f7ef;border-radius:10px;padding:11px 12px;font:14px/1.45 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:pre}
+.cmd button{flex:none;min-width:72px;min-height:44px;border:0;border-radius:10px;background:var(--sea);color:#041428;font:700 15px Inter,sans-serif;cursor:pointer}
+.cmd button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.controls div{border-left:4px solid var(--sea);padding:4px 0 4px 14px}
+.controls b{display:block;font:800 italic 20px "Exo 2",Inter,sans-serif}
+.unlock{width:100%;max-width:520px;border-radius:16px;display:block;margin-top:24px}
+footer{background:#041428;color:#a9c4dc;padding:28px 0;font-size:14px}
+footer code{color:#c8f7ef;overflow-wrap:anywhere}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.cover{max-width:360px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hero">
+    <div>
+      <img class="logo" src="img/logo.png" alt="Hydro Wave">
+      <p class="story">Somewhere beyond the breakers lies an island no one has charted. Find five stones in a single life to reveal its treasure.</p>
+    </div>
+    <div class="get">
+      <span class="tag">Test build · 14 Dec 2026</span>
+      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/prism-test-2026-12-14/Hydro-Wave-Steam-Deck.zip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
+        Download for Steam Deck
+      </a>
+      <div class="alt">
+        <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/prism-test-2026-12-14/Hydro-Wave-Windows.zip">Windows version</a>
+        <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/prism-test-2026-12-14">All files on GitHub</a>
+      </div>
+      <p class="note">Free test build. No sign-in needed. 12.4 MB zip.</p>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="install">
+  <div class="wrap split">
+    <img class="cover" src="img/cover.jpg" alt="Hydro Wave cover: a rider carving a giant turquoise wave on a crystal board">
+    <div>
+      <h2>Put it on your Steam Deck</h2>
+      <p class="lede">About ten minutes, all in Desktop Mode. Hold the power button and choose Switch to Desktop first.</p>
+      <ol class="steps">
+        <li><b>Get Chromium</b>Open Discover (the shopping bag), search Chromium, install it. The game runs inside it.</li>
+        <li><b>Download the game</b>Open this page in the Deck's browser and press Download for Steam Deck. It lands in Downloads.</li>
+        <li><b>Unpack it into Games</b>Open Konsole (Start menu, System, Konsole), paste this, press Enter:
+          <div class="cmd"><code>mkdir -p ~/Games &amp;&amp; python3 -m zipfile -e ~/Downloads/Hydro-Wave-Steam-Deck.zip ~/Games/</code><button type="button">Copy</button></div></li>
+        <li><b>Check the files</b>Both lines should end with OK.
+          <div class="cmd"><code>cd ~/Games/HydroWave &amp;&amp; sha256sum -c --quiet SHA256SUMS &amp;&amp; echo Files OK &amp;&amp; python3 launcher.py --check</code><button type="button">Copy</button></div></li>
+        <li><b>Close Steam, add the game</b>Right-click the Steam icon in the taskbar, choose Exit Steam, wait a few seconds, then run:
+          <div class="cmd"><code>cd ~/Games/HydroWave &amp;&amp; python3 Install.py --apply</code><button type="button">Copy</button></div>
+          If it lists several Steam accounts, add <code>--account</code> and your number to that line.</li>
+        <li><b>Play</b>Double-click Return to Gaming Mode. Library, Non-Steam, Hydro Wave. Press a face button once to wake the controller; tap Sound if it is silent.</li>
+      </ol>
+      <p class="lede" style="margin:18px 0 0">New test builds get posted on this page. The game plays fully offline.</p>
+    </div>
+  </div>
+</section>
+
+<section id="boards">
+  <div class="wrap">
+    <h2>Seven boards</h2>
+    <p class="lede">Start with Flare, Reef or Volt. The rest unlock on the hunt.</p>
+    <div class="boards" id="list"></div>
+    <img class="unlock" src="img/unlockables.jpg" alt="Unlockable boards: Shark, Manta, Octopus and Prism">
+  </div>
+</section>
+
+<section class="band" id="play">
+  <div class="wrap">
+    <h2>How to ride</h2>
+    <p class="lede">Controller layout from the game's guide.</p>
+    <div class="controls">
+      <div><b>Ride</b>Left stick steers. A jumps. RT drifts, LT brakes. X uses your board's ability. Bumpers cut. Y changes view.</div>
+      <div><b>Air</b>A spins, X kickflips, Y shoves, LB flips, RB rolls, B dives. Leave time to finish the trick.</div>
+      <div><b>Hunt</b>Catch breakers along their crest, ride the gold rogue wave, follow the compass. Collect all five stones in one life, then open the chest.</div>
+      <div><b>Menu</b>Start pauses. LB and RB change pages, the D-pad adjusts, A applies, B goes back. Changes save on their own.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Release <code>prism-test-2026-12-14</code> · built from prism-deck <code>6b230f1</code> + launcher fix <code>c4a372a</code> · Steam Deck zip SHA-256 <code>80bfc5b9878169866ef82b2018cb1abf8976c0fb9159d4dd6644756d43522924</code></div>
+</footer>
+
+<script>
+{
+  const boards = [
+    ['Flare', '#ff354e', 'Burst straight ahead', 'Hold a long drift', 0],
+    ['Reef', '#23aeff', 'Steer + Snap 90°', 'Chain left + right', 0],
+    ['Volt', '#ffcb20', 'Vault + landing pulse', 'Charge a pulse drift', 0],
+    ['Prism', '#ff77ef', 'Treasure', 'All-rounder', 1],
+    ['Shark', '#00d6ca', 'Double surf boost', 'Wide turns', 1],
+    ['Manta', '#ae7aff', 'Higher jumps', 'Lower speed', 1],
+    ['Octopus', '#e0405e', 'Resists currents', 'Slow pivot', 1]
+  ];
+  document.getElementById('list').innerHTML = boards.map(([n, c, a, b, locked], i) =>
+    `<div class="board" style="--c:${c}"><img src="img/board${i}.webp" alt="${n} board"><b>${n}</b><span>${a}</span><span>${b}</span>${locked ? '<em>Unlock</em>' : ''}</div>`).join('');
+  for (const btn of document.querySelectorAll('.cmd button')) {
+    btn.addEventListener('click', async () => {
+      const text = btn.previousElementSibling.textContent;
+      try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; }
+      catch { const r = document.createRange(); r.selectNodeContents(btn.previousElementSibling); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Selected'; }
+      setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
+    });
+  }
+}
+</script>
+</body>
+</html>
