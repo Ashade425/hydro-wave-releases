@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hydro Wave download</title>
-<meta name="claude:search" content="Download page for the Hydro Wave hoverboard ocean game test build. Big download buttons for the Steam Deck and Windows packages, the board lineup with each board's strengths, and step-by-step Steam Deck install commands with copy buttons. Looks like a game store landing page over a glowing ocean wave at sunset.">
+<title>Hydro Wave 035 · Emerald Coast download</title>
+<meta name="description" content="Download Hydro Wave version 035 for Windows and the experimental Steam Deck playtest. Includes Emerald Coast Race, Adventure and Proton setup.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -55,6 +55,13 @@ ol.steps b{display:block;font-size:17px}
 footer{background:#041428;color:#a9c4dc;padding:28px 0;font-size:14px}
 footer code{color:#c8f7ef;overflow-wrap:anywhere}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.cover{max-width:360px}}
+#install code, #install li{overflow-wrap:anywhere}
+#install a,#archive a:not(.btn),footer a{color:var(--sea)}
+#install .split>div{min-width:0}
+.cmd code{min-width:0}
+#archive summary{max-width:1240px;margin:auto;padding:24px 20px;cursor:pointer;color:var(--sea);font-weight:700}
+@media(max-width:860px){#install .split>div:last-child{order:-1}}
+@media(max-width:500px){.get .btn{font-size:17px}.get{padding:16px}.cmd{flex-wrap:wrap}.cmd code{white-space:normal;flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -66,25 +73,51 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
       <p class="story">Somewhere beyond the breakers lies an island no one has charted. Find five stones in a single life to reveal its treasure.</p>
     </div>
     <div class="get">
-      <span class="tag">Test build · 14 Dec 2026</span>
-      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/test-2026-12-14/Hydro-Wave-Steam-Deck.zip">
+      <span class="tag">VERSION 035 · EMERALD COAST</span>
+      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035.zip">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
-        Download for Steam Deck
+        Download Hydro Wave 035
       </a>
       <div class="alt">
-        <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/test-2026-12-14/Hydro-Wave-Windows.zip">Windows version</a>
-        <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/test-2026-12-14">All files on GitHub</a>
+        <a href="#install">Steam Deck &amp; Windows setup</a>
+        <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-035">Release 035</a>
       </div>
-      <p class="note">Free test build. No sign-in needed. 12.4 MB zip.</p>
+      <p class="note">Windows · Steam Deck via Proton (experimental) · 474 MB ZIP<br>15 Dec 2026 · No sign-in required.</p>
     </div>
   </div>
 </header>
 
+<section class="band" id="install">
+  <div class="wrap split">
+    <div>
+      <span class="tag">VERSION 035 &nbsp;·&nbsp; UNREAL ENGINE 5.9</span>
+      <h2>Emerald Coast</h2>
+      <p class="lede">Race three laps against four computer riders or set off on a solo treasure hunt. Pair any of the three riders with Rogue, Reef or Slipstream.</p>
+      <img class="cover" src="img/cover.jpg" alt="Hydro Wave cover art">
+      <h3>On Windows</h3>
+      <p>Extract the entire ZIP. Open <code>Builds/035/HydroWave/Binaries/Win64</code> and run <code>HydroWave-Win64-Shipping.exe</code>.</p>
+    </div>
+    <div>
+      <h2>Steam Deck setup</h2>
+      <p class="lede">This Windows build uses Proton on Steam Deck. We verified the menu on Windows at 1280 × 800. Testing on Deck hardware is still pending.</p>
+      <ol class="steps">
+        <li><b>Switch to Desktop</b>Hold the power button and select Switch to Desktop. <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035.zip">Download the 035 ZIP</a> and extract the entire archive into a new folder under Home/Games.</li>
+        <li><b>Add the game to Steam</b>Choose Games → Add a Non-Steam Game → Browse. Set the file type to All Files. Open <code>Builds/035/HydroWave/Binaries/Win64</code> and choose <code>HydroWave-Win64-Shipping.exe</code>. Click Add Selected Programs.</li>
+        <li><b>Enable Proton</b>In your library, open the game’s Properties → Compatibility. Force a compatibility tool and select Proton Experimental.</li>
+        <li><b>Set launch options</b>Under Properties → General, paste this line in Launch Options.
+          <div class="cmd"><code>-d3d11 -windowed -ResX=1280 -ResY=800 -NoSplash -NoZenAutoLaunch</code><button type="button">Copy</button></div></li>
+        <li><b>Ride</b>Use the Gamepad template in Steam Input. Return to Gaming Mode and open Library → Non-Steam. Press up twice on the start menu for Emerald Coast Race. Press A to select.</li>
+      </ol>
+      <p class="lede" style="margin-top:18px">Push the left stick forward to accelerate. RT drifts, LT brakes, RB boosts and A jumps. Tap A just before landing to brace.</p>
+    </div>
+  </div>
+</section>
+<details id="archive"><summary>Older downloads and instructions · Unity and browser builds</summary>
 <section class="band" id="unity" style="background:linear-gradient(180deg,#06213d,#041428);border-top:2px solid #14d9c4">
   <div class="wrap">
-    <span class="tag">NEW · Unity test 1 · 14 Dec 2026</span>
-    <h2>Hydro Wave in a real game engine</h2>
-    <p class="lede">The new Unity version: a real ocean, volumetric clouds, three starter boards. No Chromium needed. Early test: placeholder rider and islands, no sound yet.</p>
+    <span class="tag">Archive · Unity test 1 · 14 Dec 2026</span>
+    <h2>Unity prototype</h2>
+    <p class="lede">Unity prototype with a real ocean, volumetric clouds, three starter boards. No Chromium needed. Early test: placeholder rider and islands, no sound yet.</p>
     <a class="btn" id="unitydl" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/unity-test-1/Hydro-Wave-Unity-Windows-and-Deck.zip" style="max-width:520px">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
       Download Unity version
@@ -101,15 +134,15 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
   </div>
 </section>
 
-<section class="band" id="install">
+<section class="band" id="install-legacy">
   <div class="wrap split">
     <img class="cover" src="img/cover.jpg" alt="Hydro Wave cover: a rider carving a giant turquoise wave on a crystal board">
     <div>
-      <h2>Put it on your Steam Deck</h2>
-      <p class="lede">About ten minutes, all in Desktop Mode. Hold the power button and choose Switch to Desktop first.</p>
+      <h2>Browser build · 14 Dec 2026</h2>
+      <p class="lede"><a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/test-2026-12-14/Hydro-Wave-Steam-Deck.zip">Older Steam Deck ZIP</a> · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/test-2026-12-14/Hydro-Wave-Windows.zip">Older Windows ZIP</a>. Hold the power button and choose Switch to Desktop first.</p>
       <ol class="steps">
         <li><b>Get Chromium</b>Open Discover (the shopping bag), search Chromium, install it. The game runs inside it.</li>
-        <li><b>Download the game</b>Open this page in the Deck's browser and press Download for Steam Deck. It lands in Downloads.</li>
+        <li><b>Download the game</b>Choose Older Steam Deck ZIP above. It lands in Downloads.</li>
         <li><b>Unpack it into Games</b>Open Konsole (Start menu, System, Konsole), paste this, press Enter:
           <div class="cmd"><code>mkdir -p ~/Games &amp;&amp; python3 -m zipfile -e ~/Downloads/Hydro-Wave-Steam-Deck.zip ~/Games/</code><button type="button">Copy</button></div></li>
         <li><b>Check the files</b>Both lines should end with OK.
@@ -119,14 +152,14 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
           If it lists several Steam accounts, add <code>--account</code> and your number to that line.</li>
         <li><b>Play</b>Double-click Return to Gaming Mode. Library, Non-Steam, Hydro Wave. Press a face button once to wake the controller; tap Sound if it is silent.</li>
       </ol>
-      <p class="lede" style="margin:18px 0 0">New test builds get posted on this page. The game plays fully offline.</p>
+      <p class="lede" style="margin:18px 0 0">These instructions apply only to the browser build.</p>
     </div>
   </div>
 </section>
 
 <section id="boards">
   <div class="wrap">
-    <h2>Seven boards</h2>
+    <h2>Browser build boards</h2>
     <p class="lede">Start with Flare, Reef or Volt. The rest unlock on the hunt.</p>
     <div class="boards" id="list"></div>
     <img class="unlock" src="img/unlockables.jpg" alt="Unlockable boards: Shark, Manta, Octopus and Prism">
@@ -135,7 +168,7 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 
 <section class="band" id="play">
   <div class="wrap">
-    <h2>How to ride</h2>
+    <h2>Browser build controls</h2>
     <p class="lede">Controller layout from the game's guide.</p>
     <div class="controls">
       <div><b>Ride</b>Left stick steers. A jumps. RT drifts, LT brakes. X uses your board's ability. Bumpers cut. Y changes view.</div>
@@ -146,10 +179,8 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
   </div>
 </section>
 
-<footer>
-  <div class="wrap">Release <code>prism-test-2026-12-14</code> · built from prism-deck <code>6b230f1</code> + launcher fix <code>c4a372a</code> · Steam Deck zip SHA-256 <code>80bfc5b9878169866ef82b2018cb1abf8976c0fb9159d4dd6644756d43522924</code></div>
-</footer>
-
+</details>
+<footer><div class="wrap">Hydro Wave · Version 035 · Emerald Coast · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-035">Release files and checksum</a></div></footer>
 <script>
 {
   const boards = [
