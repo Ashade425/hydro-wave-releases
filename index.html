@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hydro Wave 035 · Emerald Coast download</title>
-<meta name="description" content="Download Hydro Wave version 035 for Windows and the experimental Steam Deck playtest. Includes Emerald Coast Race, Adventure and Proton setup.">
+<meta name="description" content="Download Hydro Wave version 035 for Windows and the experimental Steam Deck playtest. Get the game and auto-updating launcher together in one ZIP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -62,6 +62,13 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 #archive summary{max-width:1240px;margin:auto;padding:24px 20px;cursor:pointer;color:var(--sea);font-weight:700}
 @media(max-width:860px){#install .split>div:last-child{order:-1}}
 @media(max-width:500px){.get .btn{font-size:17px}.get{padding:16px}.cmd{flex-wrap:wrap}.cmd code{white-space:normal;flex-basis:100%}}
+.get .btn{text-align:center;padding:10px 12px;line-height:1.22}
+.get .btn.launcher{background:#06233e;color:#7bfff1;border:1px solid var(--sea);box-shadow:none;margin-top:18px;min-height:48px;font-size:18px}
+.get .btn.launcher:hover,.get .btn.launcher:focus-visible{background:#0a4357}
+#install code{overflow-wrap:anywhere}
+#install a{color:light-dark(#006d67,#54f3df)}
+@media (min-width:861px) and (max-width:1050px){.get .btn{font-size:18px}}
+@media (max-width:860px) and (orientation:landscape){.hero{grid-template-columns:1fr 1.25fr;padding:18px;gap:16px}.story{font-size:15px}.get{padding:14px}.get .btn{font-size:17px}}
 </style>
 </head>
 <body>
@@ -74,15 +81,16 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
     </div>
     <div class="get">
       <span class="tag">VERSION 035 · EMERALD COAST</span>
-      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035.zip">
+      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035-Complete.zip">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
-        Download Hydro Wave 035
+        Download game + launcher
       </a>
+      <p class="note">One ZIP · 480 MB · Automatic updates on launch<br>Windows and Steam Deck via Proton (experimental)</p>
+      <a class="btn launcher" id="launcher" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-Launcher-1.zip">Launcher only · 21 MB</a>
       <div class="alt">
-        <a href="#install">Steam Deck &amp; Windows setup</a>
-        <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-035">Release 035</a>
+        <a href="#install">Steam Deck setup</a>
+        <a href="#upgrade">Already have 035?</a>
       </div>
-      <p class="note">Windows · Steam Deck via Proton (experimental) · 474 MB ZIP<br>15 Dec 2026 · No sign-in required.</p>
     </div>
   </div>
 </header>
@@ -94,20 +102,21 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
       <h2>Emerald Coast</h2>
       <p class="lede">Race three laps against four computer riders or set off on a solo treasure hunt. Pair any of the three riders with Rogue, Reef or Slipstream.</p>
       <img class="cover" src="img/cover.jpg" alt="Hydro Wave cover art">
-      <h3>On Windows</h3>
-      <p>Extract the entire ZIP. Open <code>Builds/035/HydroWave/Binaries/Win64</code> and run <code>HydroWave-Win64-Shipping.exe</code>.</p>
+      <h3>Windows</h3>
+      <p>Extract the full ZIP. Open <code>HydroWave-Play</code> and run <strong>Play Hydro Wave.exe</strong>.</p>
+      <h3 id="upgrade">Already have 035?</h3>
+      <p>To keep your current game files, choose <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-Launcher-1.zip">Launcher only</a>. Extract <code>Play Hydro Wave.exe</code> and <code>Surf.mjpg</code> beside your existing <code>Builds</code> folder. Then follow steps 2 and 3.</p>
+      <p>The launcher starts a separate save in <code>Player</code>. Keep the original folder if you want to go back.</p>
     </div>
     <div>
       <h2>Steam Deck setup</h2>
-      <p class="lede">This Windows build uses Proton on Steam Deck. We verified the menu on Windows at 1280 × 800. Testing on Deck hardware is still pending.</p>
+      <p class="lede">Choose one download. The complete ZIP has everything together. Testing on Steam Deck hardware is still pending.</p>
       <ol class="steps">
-        <li><b>Switch to Desktop</b>Hold the power button and select Switch to Desktop. <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035.zip">Download the 035 ZIP</a>. In Dolphin, open Downloads. Right-click the ZIP and extract the entire archive into its own folder. You can leave that folder in Downloads. Keep it in place once you add it to Steam.</li>
-        <li><b>Add the game to Steam</b>Open the Steam desktop app. From its top menu choose Games → Add a Non-Steam Game → Browse. Set the file type to All Files. Inside the extracted folder, open <code>Builds/035/HydroWave/Binaries/Win64</code> and choose <code>HydroWave-Win64-Shipping.exe</code>. Click Add Selected Programs.</li>
-        <li><b>Enable Proton</b>In your library, open the game’s Properties → Compatibility. Force a compatibility tool and select Proton Experimental.</li>
-        <li><b>Set launch options</b>Under Properties → General, paste this line in Launch Options.
-          <div class="cmd"><code>-d3d11 -windowed -ResX=1280 -ResY=800 -NoSplash -NoZenAutoLaunch</code><button type="button">Copy</button></div></li>
-        <li><b>Ride</b>Use the Gamepad template in Steam Input. Return to Gaming Mode and open Library → Non-Steam. Press up twice on the start menu for Emerald Coast Race. Press A to select.</li>
+        <li><b>Extract once</b>Switch to Desktop Mode. In Downloads, right-click <code>HydroWave-035-Complete.zip</code> and choose Extract → Extract Here. Open <code>HydroWave-Play</code>. Keep this folder in place.</li>
+        <li><b>Choose Play Hydro Wave.exe</b>Right-click <code>Play Hydro Wave.exe</code> and choose Add to Steam. Already added Hydro Wave? Keep its name and edit the old shortcut instead. Open Properties → Shortcut. Browse <strong>Target</strong> to that EXE and set <strong>Start In</strong> to its folder.</li>
+        <li><b>Enable Proton and play</b>In Steam, open Properties → Compatibility. Force <strong>Proton Experimental</strong>. Clear <strong>Launch Options</strong>. Return to Gaming Mode and press Play.</li>
       </ol>
+      <p>Each launch checks for signed public game updates. You can play the installed version offline.</p>
       <p class="lede" style="margin-top:18px">Push the left stick forward to accelerate. RT drifts, LT brakes, RB boosts and A jumps. Tap A just before landing to brace.</p>
     </div>
   </div>
