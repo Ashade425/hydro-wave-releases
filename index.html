@@ -101,8 +101,8 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
       <h2>Steam Deck setup</h2>
       <p class="lede">This Windows build uses Proton on Steam Deck. We verified the menu on Windows at 1280 × 800. Testing on Deck hardware is still pending.</p>
       <ol class="steps">
-        <li><b>Switch to Desktop</b>Hold the power button and select Switch to Desktop. <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035.zip">Download the 035 ZIP</a> and extract the entire archive into a new folder under Home/Games.</li>
-        <li><b>Add the game to Steam</b>Choose Games → Add a Non-Steam Game → Browse. Set the file type to All Files. Open <code>Builds/035/HydroWave/Binaries/Win64</code> and choose <code>HydroWave-Win64-Shipping.exe</code>. Click Add Selected Programs.</li>
+        <li><b>Switch to Desktop</b>Hold the power button and select Switch to Desktop. <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-035.zip">Download the 035 ZIP</a>. In Dolphin, open Downloads. Right-click the ZIP and extract the entire archive into its own folder. You can leave that folder in Downloads. Keep it in place once you add it to Steam.</li>
+        <li><b>Add the game to Steam</b>Open the Steam desktop app. From its top menu choose Games → Add a Non-Steam Game → Browse. Set the file type to All Files. Inside the extracted folder, open <code>Builds/035/HydroWave/Binaries/Win64</code> and choose <code>HydroWave-Win64-Shipping.exe</code>. Click Add Selected Programs.</li>
         <li><b>Enable Proton</b>In your library, open the game’s Properties → Compatibility. Force a compatibility tool and select Proton Experimental.</li>
         <li><b>Set launch options</b>Under Properties → General, paste this line in Launch Options.
           <div class="cmd"><code>-d3d11 -windowed -ResX=1280 -ResY=800 -NoSplash -NoZenAutoLaunch</code><button type="button">Copy</button></div></li>
