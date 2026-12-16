@@ -69,6 +69,12 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 #install a{color:light-dark(#006d67,#54f3df)}
 @media (min-width:861px) and (max-width:1050px){.get .btn{font-size:18px}}
 @media (max-width:860px) and (orientation:landscape){.hero{grid-template-columns:1fr 1.25fr;padding:18px;gap:16px}.story{font-size:15px}.get{padding:14px}.get .btn{font-size:17px}}
+.watch065{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;min-height:46px;margin-top:20px;border:1px solid #66fce8;border-radius:30px;background:#041428e6;color:white;text-decoration:none;font:700 16px Inter,sans-serif}
+.watch065 svg{width:18px;height:18px;fill:#66fce8}
+.watch065 small{color:#8ff8f1;font-weight:500}
+.watch065:hover,.watch065:focus-visible{background:#0a4357;outline:2px solid white;outline-offset:3px}
+#run065{margin-top:18px;width:100%;max-width:640px;aspect-ratio:16/9;background:#020914;border-radius:14px;box-shadow:0 8px 22px #00142799}
+#run065:not([hidden]){display:block}
 </style>
 </head>
 <body>
@@ -78,6 +84,11 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
     <div>
       <img class="logo" src="img/logo.png" alt="Hydro Wave">
       <p class="story">Somewhere beyond the breakers lies an island no one has charted. Find five stones in a single life to reveal its treasure.</p>
+      <a class="watch065" href="gameplay-065.mp4" aria-controls="run065">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2v16l14-8z"/></svg>
+        Play video <small>065 · 0:12</small>
+      </a>
+      <video id="run065" controls playsinline hidden preload="none" aria-label="Hydro Wave 065 gameplay, daytime ride and nighttime Kraken escape" src="gameplay-065.mp4"></video>
     </div>
     <div class="get">
       <span class="tag">VERSION 065 · EMERALD COAST</span>
@@ -204,6 +215,20 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 <footer><div class="wrap">Hydro Wave · Version 065 · Emerald Coast · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-065">Release files and checksum</a></div></footer>
 <script>
 {
+  const watch = document.querySelector('.watch065');
+  const run = document.getElementById('run065');
+  watch.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || run.error || !run.canPlayType('video/mp4')) return;
+    event.preventDefault();
+    run.hidden = false;
+    run.play().catch(() => { run.focus(); });
+    run.scrollIntoView({block:'nearest'});
+  });
+  run.addEventListener('error', () => {
+    run.hidden = true;
+    watch.href = 'https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-065/HydroWave-065-Mobile.mp4';
+    watch.textContent = 'Download video · 8.7 MB';
+  }, {once:true});
   const boards = [
     ['Flare', '#ff354e', 'Burst straight ahead', 'Hold a long drift', 0],
     ['Reef', '#23aeff', 'Steer + Snap 90°', 'Chain left + right', 0],
