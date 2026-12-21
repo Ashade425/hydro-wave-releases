@@ -84,14 +84,14 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
     <div>
       <img class="logo" src="img/logo.png" alt="Hydro Wave">
       <p class="story">Somewhere beyond the breakers lies an island no one has charted. Find five stones in a single life to reveal its treasure.</p>
-      <a class="watch065" href="gameplay-065.mp4" aria-controls="run065">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2v16l14-8z"/></svg>
-        Play video <small>065 · 0:12</small>
+      <a class="watch065" href="gameplay/" style="background:#66fce8;color:#041428">
+        <svg viewBox="0 0 20 20" aria-hidden="true" style="fill:currentColor"><path d="M4 2v16l14-8z"/></svg>
+        Watch latest videos
       </a>
-      <a class="watch065" href="updates/105/">What’s new in 105</a>
-      <a class="watch065" href="gameplay/">Gameplay previews</a>
       <a class="watch065" href="current/">Current build</a>
+      <a class="watch065" href="updates/105/">What’s new in 105</a>
       <a class="watch065" href="plan/">Open game ideas</a>
+      <a class="watch065" href="gameplay-065.mp4" aria-controls="run065">Archive <small>065 · 0:12</small></a>
       <video id="run065" controls playsinline hidden preload="none" aria-label="Hydro Wave 065 gameplay, daytime ride and nighttime Kraken escape" src="gameplay-065.mp4"></video>
     </div>
     <div class="get">
@@ -232,7 +232,7 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 <footer><div class="wrap">Hydro Wave · Version 105 · Wave Break · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-105">Release files and checksum</a></div></footer>
 <script>
 {
-  const watch = document.querySelector('.watch065');
+  const watch = document.querySelector('[aria-controls="run065"]');
   const run = document.getElementById('run065');
   watch.addEventListener('click', event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || run.error || !run.canPlayType('video/mp4')) return;
