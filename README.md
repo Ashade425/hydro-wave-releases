@@ -1,6 +1,6 @@
 # Hydro Wave downloads
 
-[Read the full build plan, all 44 ideas and later updates](https://ashade425.github.io/hydro-wave-releases/plan/)
+[Open game ideas, proposals and past work](https://ashade425.github.io/hydro-wave-releases/plan/)
 
 Test builds of **Hydro Wave**, a hoverboard ocean exploration game.
 
