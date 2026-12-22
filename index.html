@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hydro Wave 110 · Obsidian download</title>
-<meta name="description" content="Download Hydro Wave version 110 for Windows and the experimental Steam Deck playtest. Get the game and auto-updating launcher together in one ZIP.">
+<title>Hydro Wave 111 · Fire and Ice download</title>
+<meta name="description" content="Download Hydro Wave version 111 for Windows and the experimental Steam Deck playtest. Get the game and auto-updating launcher together in one ZIP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -32,26 +32,11 @@ header::after{content:"";position:absolute;inset:0;background:linear-gradient(18
 section{padding:64px 0}
 .band{background:var(--band)}
 .lede{color:var(--soft);max-width:44em;margin:0 0 28px}
-.boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
-.board{background:#0d2238;color:#eaf7ff;border-radius:16px;padding:14px 14px 16px;border-top:4px solid var(--c)}
-.board img{width:100%;aspect-ratio:2/1;object-fit:contain;display:block}
-.board b{display:block;font:800 italic 21px "Exo 2",Inter,sans-serif;color:var(--c);margin-top:6px}
-.board span{display:block;font-size:14px;color:#b9d0e4}
-.board em{font-style:normal;font-size:12px;font-weight:700;color:#041428;background:#ffd36b;border-radius:99px;padding:2px 8px;display:inline-block;margin-top:8px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:start}
-.cover{width:100%;border-radius:18px;display:block;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,64px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
 ol.steps li{counter-increment:s;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 62px;position:relative}
 ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--sea);color:#041428;font:800 italic 18px/32px "Exo 2",Inter,sans-serif;text-align:center}
 ol.steps b{display:block;font-size:17px}
-.cmd{display:flex;gap:8px;margin-top:10px;align-items:stretch}
-.cmd code{flex:1;background:#041428;color:#c8f7ef;border-radius:10px;padding:11px 12px;font:14px/1.45 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:pre}
-.cmd button{flex:none;min-width:72px;min-height:44px;border:0;border-radius:10px;background:var(--sea);color:#041428;font:700 15px Inter,sans-serif;cursor:pointer}
-.cmd button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.controls div{border-left:4px solid var(--sea);padding:4px 0 4px 14px}
-.controls b{display:block;font:800 italic 20px "Exo 2",Inter,sans-serif}
-.unlock{width:100%;max-width:520px;border-radius:16px;display:block;margin-top:24px}
 footer{background:#041428;color:#a9c4dc;padding:28px 0;font-size:14px}
 footer code{color:#c8f7ef;overflow-wrap:anywhere}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.cover{max-width:360px}}
@@ -75,6 +60,14 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 .watch065:hover,.watch065:focus-visible{background:#0a4357;outline:2px solid white;outline-offset:3px}
 #run065{margin-top:18px;width:100%;max-width:640px;aspect-ratio:16/9;background:#020914;border-radius:14px;box-shadow:0 8px 22px #00142799}
 #run065:not([hidden]){display:block}
+h1{font-size:clamp(36px,5.4vw,72px);text-transform:uppercase;text-shadow:0 4px 22px #00132d;margin-top:10px}
+h1 span{color:#ffad5d}h1 em{color:#7cfaff}
+header::after{background:linear-gradient(0deg,#00112af5,#00112a99 55%,transparent),linear-gradient(120deg,#cc380442,transparent 50%,#00eaff42)}
+summary{cursor:pointer;font:italic 800 25px "Exo 2",sans-serif}
+.watch065{margin-top:12px}
+.get{border-top:3px solid #62f6ff}
+.get .tag{background:linear-gradient(105deg,#ffaf65,#ffe9c7 44%,#77f7ff)}
+#install h2{margin-top:8px}
 </style>
 </head>
 <body>
@@ -83,25 +76,24 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
   <div class="hero">
     <div>
       <img class="logo" src="img/logo.png" alt="Hydro Wave">
-      <p class="story">Somewhere beyond the breakers lies an island no one has charted. Find seven stones in a single life to reveal its treasure.</p>
+      <h1><span>Fire</span> and <em>Ice</em></h1>
+      <p class="story">Dodge the eruption at Obsidian. Carve through the ice arches at Sapphire. Find seven stones in one life to reveal the treasure.</p>
+      <a class="watch065" href="updates/111/">What’s new in 111 ↗</a>
       <a class="watch065" href="gameplay/" style="background:#66fce8;color:#041428">
         <svg viewBox="0 0 20 20" aria-hidden="true" style="fill:currentColor"><path d="M4 2v16l14-8z"/></svg>
-        Watch latest videos
+        Previous gameplay · 110
       </a>
       <a class="watch065" href="current/">Current build</a>
-      <a class="watch065" href="updates/110/">What’s new in 110</a>
-      <a class="watch065" href="plan/">Open game ideas</a>
-      <a class="watch065" href="gameplay-065.mp4" aria-controls="run065">Archive <small>065 · 0:12</small></a>
-      <video id="run065" controls playsinline hidden preload="none" aria-label="Hydro Wave 065 gameplay, daytime ride and nighttime Kraken escape" src="gameplay-065.mp4"></video>
+
+      <a class="watch065" href="plan/">Roadmap</a>
     </div>
     <div class="get">
-      <span class="tag">VERSION 110 · OBSIDIAN</span>
-      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-110/HydroWave-110.zip">
+      <span class="tag">VERSION 111 · FIRE AND ICE</span>
+      <a class="btn" id="deck" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-111/HydroWave-111.zip">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
         Download game + launcher
       </a>
-      <p class="note">One ZIP · 721 MB · Automatic updates on launch<br>Windows and Steam Deck via Proton (experimental)</p>
-      <a class="btn launcher" id="launcher" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-Launcher-1.zip">Launcher only · 21 MB</a>
+      <p class="note">One ZIP · 604 MB · Automatic updates on launch<br>Windows and Steam Deck via Proton (experimental)</p>
       <div class="alt">
         <a href="#install">Steam Deck setup</a>
         <a href="#upgrade">Already installed?</a>
@@ -113,23 +105,45 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
 <section class="band" id="install">
   <div class="wrap split">
     <div>
-      <span class="tag">VERSION 110 &nbsp;·&nbsp; UNREAL ENGINE 5.9</span>
+      <span class="tag">VERSION 111 &nbsp;·&nbsp; UNREAL ENGINE 5.9</span>
+      <h2>Play Hydro Wave</h2>
+      <h3>Windows</h3>
+      <p>Extract the full ZIP into its own folder. Open <code>HydroWave-111</code> and run <strong>Play Hydro Wave.exe</strong>.</p>
+      <h3 id="upgrade">Already installed?</h3>
+      <p>If you already use <strong>Play Hydro Wave.exe</strong>, close the game and press Play again while online to get 111. Leave at least 4 GB free for the update. On Steam Deck, keep the new game open for a minute after startup to remove verified older builds. Your saves and changed folders stay in place. For a fresh installation keep <code>Play Hydro Wave.exe</code>, <code>Surf.mjpg</code> and <code>Builds</code> together.</p>
+      <p>Existing launcher saves stay in <code>Player</code>. Standalone game saves stay separate. Keep the original folder if you want to go back.</p>
+    </div>
+    <div>
+      <h2>Steam Deck setup</h2>
+      <p class="lede">Already using <strong>Play Hydro Wave.exe</strong>? Close the game and press Play while online. First time here? The orange button includes the game and launcher. Tested on Windows. Steam Deck compatibility is experimental.</p>
+      <ol class="steps">
+        <li><b>Extract once</b>Switch to Desktop Mode. In Downloads, right-click <code>HydroWave-111.zip</code> and extract the whole ZIP into its own folder. Open <code>HydroWave-111</code>. Keep this folder in place.</li>
+        <li><b>Choose Play Hydro Wave.exe</b>Right-click <code>Play Hydro Wave.exe</code> and choose Add to Steam. Already added Hydro Wave? Keep its name and edit the old shortcut instead. Open Properties → Shortcut. Browse <strong>Target</strong> to that EXE and set <strong>Start In</strong> to its folder.</li>
+        <li><b>Enable Proton and play</b>In Steam, open Properties → Compatibility. Force <strong>Proton Experimental</strong>. Clear <strong>Launch Options</strong>. Return to Gaming Mode and press Play.</li>
+      </ol>
+      <h3>Quick settings</h3>
+      <p>Open <strong>Settings → Advanced</strong>. From the first option, press <strong>Up once</strong> for ECHO radio or <strong>Up twice</strong> for Power saver. Save to apply. On a detected Steam Deck, Power saver targets 30 FPS.</p>
+      <p>Each launch checks for signed public game updates. You can play the installed version offline.</p>
+      <p class="lede" style="margin-top:18px">Push the left stick forward to accelerate. RT drifts, LT brakes, RB boosts and A jumps. Tap A just before landing to brace.</p>
+    </div>
+  </div>
+</section>
+<section><div class="wrap"><p><a href="gameplay/#110-obsidian-slipstream-apex">Previous footage · Build 110 · Slipstream at Obsidian ↗</a></p><details><summary>Riding guide · Adventure and racing</summary>
       <h2>Emerald Coast</h2>
       <p class="lede">Race a friend and three computer riders on Emerald Coast. Online racing is experimental. Solo Adventure and solo racing still work offline.</p>
-      <img class="cover" src="img/cover.jpg" alt="Hydro Wave cover art">
+
       <h3>Riders and the Kraken</h3>
-      <p><strong>Race with friends</strong> — Both racers need 110. On the title screen, press Square on a PS4 controller, X on Deck or F on a keyboard. One player chooses Host, picks a board, then shares the six-character code privately. The other chooses Join, uses the D-pad and A to enter the code, then presses A again to pick a board. The host starts the race when both riders are ready.</p>
+      <p><strong>Race with friends</strong> — Both racers need 111. On the title screen, press Square on a PS4 controller, X on Deck or F on a keyboard. One player chooses Host, picks a board, then shares the six-character code privately. The other chooses Join, uses the D-pad and A to enter the code, then presses A again to pick a board. The host starts the race when both riders are ready.</p>
       <p>Waterspouts and whirlpools move and change with every Adventure run. Follow the cyan triangle to a funnel and jump in for a sky launch. A gold marker means five seconds or less to catch it. Turn away from the pink whirlpool spiral. Repel a shark by releasing a charged drift wave.</p>
       <p><strong>Unlock Prism</strong> — Collect seven stones in one run and open the Sanctuary chest. On your next Adventure, move left from Rogue and press A on Deck or Cross on PS4. Evade the Shadow Rider long enough and he breaks off the chase. Wiping out restores the map’s starting light.</p>
       <h3>Ride Twin Falls</h3>
       <p>After Gate 02, take the left line through Gate 03. Follow the foam under both gold arches and pass Gate 04 on the way. Drift in the current until BOOST PRIMED lights up for a faster exit.</p>
       <p>Listen for the high note. Press A when the wave timer reaches the gold zone near 0.60 s. A perfect clear gives you 20% extra boost for six seconds. Press RB after landing to use it.</p>
       <p>Hold RT and steer to drift. Three lit bars mean your wave is ready. Keep drifting for more power or aim with the right stick and release RT. Ride between the foam ridges to draft. Gold markers show who’s riding your trail.</p>
-      <h3>Obsidian Island</h3><p>Use D-pad Right or Tab to find Obsidian in the Island Atlas. Follow the current streaks, dodge molten rocks and watch the deck temperature as the ash thickens. <a href="gameplay/#110-obsidian-slipstream-apex">Watch the volcanic approach with sound</a>.</p>
       <h3>Board Evolution</h3><p>Earn XP on each board in solo Adventure. Hold L2 / LT / V in board select to preview the next upgrade. Fill both bars and hold R1 / RB / E as you release drift to fire your super.</p><h3>Ruby Tidal Canyon</h3>
-      <p><strong>Adventure is solo in 110.</strong> Press D-pad Right or Tab on open water to pin Ruby. Follow the flood between scarlet cliffs or take the wider western route. Watch the rays bank before the current turns. Align both mirrors on shore and return to the pier.</p>
+      <p><strong>Adventure is solo in 111.</strong> Press D-pad Right or Tab on open water to pin Ruby. Follow the flood between scarlet cliffs or take the wider western route. Watch the rays bank before the current turns. Align both mirrors on shore and return to the pier.</p>
       <h3>Wave Break</h3>
-      <p><a href="updates/110/">What’s new in 110 · Obsidian and controls</a></p>
+      <p><a href="updates/111/">What’s new in 111 · Fire and Ice</a></p>
       <p>Watch the countdown and steer toward the shoulder of a giant wave. Category 3 can reach 60 metres (197 ft). Rogue can split ordinary breakers. Reef and Slipstream weaken them.</p>
       <p>After a solo Adventure wipeout, press Triangle / Y / T for the last five seconds, or Cross / A to skip. From board selection, hold L2 / LT / V while starting a replay to watch just the finish.</p>
       <h3>Needle Gate</h3>
@@ -145,130 +159,7 @@ footer code{color:#c8f7ef;overflow-wrap:anywhere}
       <p>Choose <strong>Adventure</strong>, press A and hold the left stick forward into open water. Watch for the breaker countdown. Jump with A at about 0.6 seconds to clear it, or turn alongside the crest at 33 km/h or faster to catch it. Once you’re surfing, tap A to launch.</p>
       <p>In the air, press X for a kickflip, Y for a shove-it or B for an invert. Tap left or right on the D-pad for a spin. Hold RT with the D-pad for a roll. Finish the move and tap A in the last 0.2 seconds for a clean landing.</p>
       <p>For the Kraken, press Y on the water outside a hunt to switch to night. Watch for a dark shape moving beneath the glow. The warning names the arm first. Follow the TAP direction briefly, then centre the left stick. A second group can surface on your new route.</p>
-      <h3>Windows</h3>
-      <p>Extract the full ZIP into its own folder. Open <code>HydroWave-110</code> and run <strong>Play Hydro Wave.exe</strong>.</p>
-      <h3 id="upgrade">Already installed?</h3>
-      <p>If you already use <strong>Play Hydro Wave.exe</strong>, close the game and press Play again while online to get 110. Leave at least 4 GB free for the update. On Steam Deck, keep the new game open for a minute after startup to remove verified older builds. Your saves and changed folders stay in place. If you still start the old game EXE, choose <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-035/HydroWave-Launcher-1.zip">Launcher only</a>. Extract <code>Play Hydro Wave.exe</code> and <code>Surf.mjpg</code> beside your existing <code>Builds</code> folder. Then follow steps 2 and 3.</p>
-      <p>Existing launcher saves stay in <code>Player</code>. Standalone game saves stay separate. Keep the original folder if you want to go back.</p>
-    </div>
-    <div>
-      <h2>Steam Deck setup</h2>
-      <p class="lede">Already using <strong>Play Hydro Wave.exe</strong>? Close the game and press Play while online. First time here? The orange button includes the game and launcher. Tested on Windows. Steam Deck compatibility is experimental.</p>
-      <ol class="steps">
-        <li><b>Extract once</b>Switch to Desktop Mode. In Downloads, right-click <code>HydroWave-110.zip</code> and extract the whole ZIP into its own folder. Open <code>HydroWave-110</code>. Keep this folder in place.</li>
-        <li><b>Choose Play Hydro Wave.exe</b>Right-click <code>Play Hydro Wave.exe</code> and choose Add to Steam. Already added Hydro Wave? Keep its name and edit the old shortcut instead. Open Properties → Shortcut. Browse <strong>Target</strong> to that EXE and set <strong>Start In</strong> to its folder.</li>
-        <li><b>Enable Proton and play</b>In Steam, open Properties → Compatibility. Force <strong>Proton Experimental</strong>. Clear <strong>Launch Options</strong>. Return to Gaming Mode and press Play.</li>
-      </ol>
-      <p>Each launch checks for signed public game updates. You can play the installed version offline.</p>
-      <p class="lede" style="margin-top:18px">Push the left stick forward to accelerate. RT drifts, LT brakes, RB boosts and A jumps. Tap A just before landing to brace.</p>
-    </div>
-  </div>
-</section>
-<details id="archive"><summary>Older downloads and instructions · Unity and browser builds</summary>
-<section class="band" id="unity" style="background:linear-gradient(180deg,#06213d,#041428);border-top:2px solid #14d9c4">
-  <div class="wrap">
-    <span class="tag">Archive · Unity test 1 · 14 Dec 2026</span>
-    <h2>Unity prototype</h2>
-    <p class="lede">Unity prototype with a real ocean, volumetric clouds, three starter boards. No Chromium needed. Early test: placeholder rider and islands, no sound yet.</p>
-    <a class="btn" id="unitydl" href="https://github.com/Ashade425/hydro-wave-releases/releases/download/unity-test-1/Hydro-Wave-Unity-Windows-and-Deck.zip" style="max-width:520px">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16"/></svg>
-      Download Unity version
-    </a>
-    <p class="note">Works on Steam Deck and Windows. Free, no sign-in. 61 MB zip.</p>
-    <h3 style="margin-top:22px">On the Steam Deck (Desktop Mode)</h3>
-    <ol class="steps">
-      <li><b>Download and unzip</b>Press the button above. Open Downloads, right-click the zip, choose Extract, Extract archive here.</li>
-      <li><b>Add to Steam</b>In Steam: Games, Add a Non-Steam Game, Browse. Set the file type to All Files, open the HydroWave-Unity folder, pick <code>HydroWave.exe</code>, Add Selected Programs.</li>
-      <li><b>Turn Proton ON</b>Right-click Hydro Wave in your library, Properties, Compatibility, tick Force the use of a specific Steam Play compatibility tool, pick Proton Experimental. (This is the opposite of the web version.)</li>
-      <li><b>Play</b>Back to Gaming Mode, press Play. Right trigger to go, left stick to steer, A to jump (hold for higher), right stick to spin. D-pad left/right swaps boards.</li>
-    </ol>
-    <p class="lede" style="margin:14px 0 0">On Windows: unzip and double-click HydroWave.exe.</p>
-  </div>
-</section>
-
-<section class="band" id="install-legacy">
-  <div class="wrap split">
-    <img class="cover" src="img/cover.jpg" alt="Hydro Wave cover: a rider carving a giant turquoise wave on a crystal board">
-    <div>
-      <h2>Browser build · 14 Dec 2026</h2>
-      <p class="lede"><a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/test-2026-12-14/Hydro-Wave-Steam-Deck.zip">Older Steam Deck ZIP</a> · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/download/test-2026-12-14/Hydro-Wave-Windows.zip">Older Windows ZIP</a>. Hold the power button and choose Switch to Desktop first.</p>
-      <ol class="steps">
-        <li><b>Get Chromium</b>Open Discover (the shopping bag), search Chromium, install it. The game runs inside it.</li>
-        <li><b>Download the game</b>Choose Older Steam Deck ZIP above. It lands in Downloads.</li>
-        <li><b>Unpack it into Games</b>Open Konsole (Start menu, System, Konsole), paste this, press Enter:
-          <div class="cmd"><code>mkdir -p ~/Games &amp;&amp; python3 -m zipfile -e ~/Downloads/Hydro-Wave-Steam-Deck.zip ~/Games/</code><button type="button">Copy</button></div></li>
-        <li><b>Check the files</b>Both lines should end with OK.
-          <div class="cmd"><code>cd ~/Games/HydroWave &amp;&amp; sha256sum -c --quiet SHA256SUMS &amp;&amp; echo Files OK &amp;&amp; python3 launcher.py --check</code><button type="button">Copy</button></div></li>
-        <li><b>Close Steam, add the game</b>Right-click the Steam icon in the taskbar, choose Exit Steam, wait a few seconds, then run:
-          <div class="cmd"><code>cd ~/Games/HydroWave &amp;&amp; python3 Install.py --apply</code><button type="button">Copy</button></div>
-          If it lists several Steam accounts, add <code>--account</code> and your number to that line.</li>
-        <li><b>Play</b>Double-click Return to Gaming Mode. Library, Non-Steam, Hydro Wave. Press a face button once to wake the controller. Tap Sound if it is silent.</li>
-      </ol>
-      <p class="lede" style="margin:18px 0 0">These instructions apply only to the browser build.</p>
-    </div>
-  </div>
-</section>
-
-<section id="boards">
-  <div class="wrap">
-    <h2>Browser build boards</h2>
-    <p class="lede">Start with Flare, Reef or Volt. The rest unlock on the hunt.</p>
-    <div class="boards" id="list"></div>
-    <img class="unlock" src="img/unlockables.jpg" alt="Unlockable boards: Shark, Manta, Octopus and Prism">
-  </div>
-</section>
-
-<section class="band" id="play">
-  <div class="wrap">
-    <h2>Browser build controls</h2>
-    <p class="lede">Controller layout from the game's guide.</p>
-    <div class="controls">
-      <div><b>Ride</b>Left stick steers. A jumps. RT drifts, LT brakes. X uses your board's ability. Bumpers cut. Y changes view.</div>
-      <div><b>Air</b>A spins, X kickflips, Y shoves, LB flips, RB rolls, B dives. Leave time to finish the trick.</div>
-      <div><b>Hunt</b>Catch breakers along their crest, ride the gold rogue wave, follow the compass. Collect all seven stones in one life, then open the chest.</div>
-      <div><b>Menu</b>Start pauses. LB and RB change pages, the D-pad adjusts, A applies, B goes back. Changes save on their own.</div>
-    </div>
-  </div>
-</section>
-
-</details>
-<footer><div class="wrap">Hydro Wave · Version 110 · Obsidian · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-110">Release files and checksum</a></div></footer>
-<script>
-{
-  const watch = document.querySelector('[aria-controls="run065"]');
-  const run = document.getElementById('run065');
-  watch.addEventListener('click', event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || run.error || !run.canPlayType('video/mp4')) return;
-    event.preventDefault();
-    run.hidden = false;
-    run.play().catch(() => { run.focus(); });
-    run.scrollIntoView({block:'nearest'});
-  });
-  run.addEventListener('error', () => {
-    run.hidden = true;
-    watch.href = 'https://github.com/Ashade425/hydro-wave-releases/releases/download/ue5-065/HydroWave-065-Mobile.mp4';
-    watch.textContent = 'Download video · 8.7 MB';
-  }, {once:true});
-  const boards = [
-    ['Flare', '#ff354e', 'Burst straight ahead', 'Hold a long drift', 0],
-    ['Reef', '#23aeff', 'Steer + Snap 90°', 'Chain left + right', 0],
-    ['Volt', '#ffcb20', 'Vault + landing pulse', 'Charge a pulse drift', 0],
-    ['Prism', '#ff77ef', 'Treasure', 'All-rounder', 1],
-    ['Shark', '#00d6ca', 'Double surf boost', 'Wide turns', 1],
-    ['Manta', '#ae7aff', 'Higher jumps', 'Lower speed', 1],
-    ['Octopus', '#e0405e', 'Resists currents', 'Slow pivot', 1]
-  ];
-  document.getElementById('list').innerHTML = boards.map(([n, c, a, b, locked], i) =>
-    `<div class="board" style="--c:${c}"><img src="img/board${i}.webp" alt="${n} board"><b>${n}</b><span>${a}</span><span>${b}</span>${locked ? '<em>Unlock</em>' : ''}</div>`).join('');
-  for (const btn of document.querySelectorAll('.cmd button')) {
-    btn.addEventListener('click', async () => {
-      const text = btn.previousElementSibling.textContent;
-      try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; }
-      catch { const r = document.createRange(); r.selectNodeContents(btn.previousElementSibling); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Selected'; }
-      setTimeout(() => { btn.textContent = 'Copy'; }, 1800);
-    });
-  }
-}
-</script>
+</details></div></section>
+<footer><div class="wrap">Hydro Wave · Version 111 · Fire and Ice · <a href="https://github.com/Ashade425/hydro-wave-releases/releases/tag/ue5-111">Release files and checksum</a></div></footer>
 </body>
 </html>
