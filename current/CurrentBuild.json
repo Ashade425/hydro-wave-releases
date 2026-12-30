@@ -1,0 +1,258 @@
+{
+  "build": 140,
+  "public": 140,
+  "title": "The Awakening",
+  "goal": "Find three routes through Tanzanite, collect seven gems and uncover Sanctuary.",
+  "updated": "2026-12-30 03:04",
+  "now": [
+    [
+      "The Awakening",
+      "Build 140 is available through Play Hydro Wave. Both riders need the update for a shared adventure. The videos below reveal the ending."
+    ],
+    [
+      "Tanzanite",
+      "Solo and two-player Windows test riders reached the gem on all three routes. On Aurora Falls, each rider now gets a camera move and music when they cross the gem. The pair shares one reward."
+    ],
+    [
+      "Watch with care",
+      "Bright water, rapid motion and flashing effects appear in gameplay. Avoid these videos if sensitive to flashes. Playback starts only when you choose a clip."
+    ],
+    [
+      "Flashing lights",
+      "Do not play this build, and do not watch it, if you are sensitive to flashing lights. Parts of the game flash more than three times a second. That is faster than the limit used to protect people who can get seizures from flashing light. These parts do: riding fast on the open sea, by day and by night, where foam and glitter flash on every ride, the storm at Amethyst at night, and the lava race, worst on the Extreme track."
+    ],
+    [
+      "Flashing lights: more",
+      "Your board's own wake may flash too, most of all at night and when you ride back over it, on the sea and on the lava. The lava river at Obsidian and its lake fill the picture with moving gold and orange. On Obsidian's lava lake, hitting the pier can swing the camera between bright lava and black rock, and that flashes too. At Tanzanite, a fast boost over a glowing whirlpool at night can flash for about a second."
+    ],
+    [
+      "Flashing lights: more (2)",
+      "Charybdis is off in Settings, Advanced, because her attack can flash strongly. Leave her off if you or anyone watching is sensitive to flashing. More can flash or flicker: lightning by day and by night, glowing lava rock close to the camera, waves, spray, clouds and bright rocks that sweep past. In the calm circle lights can flare up in the fog."
+    ],
+    [
+      "Flashing lights: more (3)",
+      "When a dead rider goes through you there, the picture goes dark for a moment, or flashes pale blue if you turned off Creatures hide in the fog. After a hit your board blinks white twice a second, and by night the fog can get darker with it. Softer lightning, in Settings, Advanced, New in 135, makes the lightning light up the sky less. It does not make the storm safe for you."
+    ]
+  ],
+  "review": [
+    [
+      "Steam Deck",
+      "One player reported a return to Steam after a wipeout in 139. We have not reproduced the exit on Windows. Physical Deck verification is still open."
+    ],
+    [
+      "Ocean lighting",
+      "Rapid flashing remains in gameplay. Avoid playing or watching if you are sensitive to flashing lights."
+    ]
+  ],
+  "next": [
+    [
+      "Build 141",
+      "Reduce flashing, review handheld performance and polish the island and finale cameras. Plan the opening film around Kai, Mira and Jett."
+    ],
+    [
+      "Island review",
+      "Compare the seven approaches, wildlife, wake colors and handling in longer play sessions."
+    ],
+    [
+      "Steam Deck",
+      "Compare readable warnings, frame pacing and audio levels on a physical handheld."
+    ]
+  ],
+  "done": [
+    [
+      "Seven islands",
+      "Corrected the Adventure island positions and regional boundaries. Each gem has its own scene and the last gem changes how Sanctuary rises."
+    ],
+    [
+      "Prism",
+      "Two Windows players crossed all 14 gates, reached credits and found Prism in the selector after restarting."
+    ],
+    [
+      "Sapphire as the seventh gem",
+      "The daytime Sanctuary rise passed a 2,572-frame lighting check at 60 fps. The recording includes four ECHO lines and the score stayed in sync at five checkpoints. Night and reduced motion still need review."
+    ],
+    [
+      "Private Windows tests",
+      "The daylight vault video includes three ECHO calls. Three archived 139 replays and a new End Ride recording played back in the development build."
+    ]
+  ],
+  "clips": [
+    {
+      "id": "140-vault",
+      "island": "Sanctuary",
+      "route": "Library and Prism vault",
+      "board": "Rogue",
+      "light": "Day"
+    },
+    {
+      "id": "140-ruby",
+      "island": "Ruby",
+      "route": "Seventh gem",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-night",
+      "island": "Seven gem pickups",
+      "route": "Night",
+      "board": "Gameplay",
+      "light": "Night"
+    },
+    {
+      "id": "140-day",
+      "island": "Seven gem pickups",
+      "route": "Day",
+      "board": "Gameplay",
+      "light": "Day"
+    },
+    {
+      "id": "140-sapphire",
+      "island": "Sapphire",
+      "route": "Seventh gem",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-tanzanite",
+      "island": "Tanzanite",
+      "route": "Seventh gem",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-helix",
+      "island": "Tanzanite",
+      "route": "Crystal Helix",
+      "board": "Reef",
+      "light": "With sound"
+    },
+    {
+      "id": "140-pier",
+      "island": "Sanctuary",
+      "route": "The pier",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-library",
+      "island": "Sanctuary",
+      "route": "Lost Library",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-prism",
+      "island": "Sanctuary",
+      "route": "Prism transformation",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-topaz",
+      "island": "Topaz",
+      "route": "Seventh gem",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-rise",
+      "island": "Sanctuary",
+      "route": "Island rising",
+      "board": "Gameplay",
+      "light": "With sound"
+    },
+    {
+      "id": "140-silent",
+      "island": "Tanzanite",
+      "route": "Early silent reveal",
+      "board": "Gameplay",
+      "light": "Silent"
+    },
+    {
+      "id": "140-aurora",
+      "island": "Aurora Falls",
+      "route": "Rogue",
+      "board": "Rogue",
+      "light": "Silent"
+    },
+    {
+      "id": "140-reef",
+      "island": "Crystal Helix",
+      "route": "Reef",
+      "board": "Reef",
+      "light": "Silent"
+    },
+    {
+      "id": "140-inversion",
+      "island": "Inversion",
+      "route": "Slipstream",
+      "board": "Slipstream",
+      "light": "Silent"
+    },
+    {
+      "id": "140-legacy",
+      "island": "Sanctuary",
+      "route": "Early rise",
+      "board": "Gameplay",
+      "light": "Silent"
+    }
+  ],
+  "biomes": [
+    [
+      "Emerald",
+      "3effaf",
+      "Main rebuild",
+      "Twelve rock formations split two river mouths. A moving crest brings strong current and a downdraft.",
+      "Check the flood warnings, alternate line and landing.",
+      "113-emerald"
+    ],
+    [
+      "Ruby",
+      "ff646e",
+      "Tidal canyon",
+      "Two surges change order with the direction of the tide.",
+      "Follow the rays and check the longer route during reversal.",
+      null
+    ],
+    [
+      "Amber",
+      "ffa647",
+      "Fossil slalom",
+      "Low mist rolls between the fossil ribs. Gar jump as wakes switch sides. Use the lee of a rib for shelter.",
+      "Check gar timing and clearance at each gate.",
+      null
+    ],
+    [
+      "Topaz",
+      "ffe33f",
+      "Terraced pools",
+      "Dust fronts move through the glare. Ride the shelf jets for lift or recover in the sheltered pockets.",
+      "Compare lift and landing control on all boards.",
+      null
+    ],
+    [
+      "Obsidian",
+      "ff774d",
+      "Volcanic coast",
+      "Watch for direct impacts among the volleys and glass formations. ECHO warns about the surge after the splash.",
+      "Check both exits, warnings and late whirlpool escapes.",
+      null
+    ],
+    [
+      "Sapphire",
+      "65dafa",
+      "Ice edge",
+      "Crimson hunters show up at the boundary. Solid ice shelters you from pursuing fins and roaming arms.",
+      "Verify shelf grip, pack escapes and braking in both skies.",
+      null
+    ],
+    [
+      "Amethyst",
+      "cf97ff",
+      "Storm reef",
+      "Listen for the thunder as the marked lanes flash. The storm reef breaks pursuit.",
+      "Recheck both approaches and the three crystals with the new systems.",
+      null
+    ]
+  ]
+}
